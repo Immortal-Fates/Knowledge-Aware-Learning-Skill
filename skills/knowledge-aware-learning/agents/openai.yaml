@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨领域增量学习"
+  short_description: "按个人知识模型筛选论文与视频的新增机制、假设变化和关键证据"
+  default_prompt: "使用 $knowledge-aware-learning 按我的已有知识增量总结这份材料。"

@@ -1,0 +1,6 @@
+[submodule "deps/paper-summary"]
+	path = deps/paper-summary
+	url = https://github.com/Immortal-Fates/Paper-Summary-Skill.git
+[submodule "deps/videobook"]
+	path = deps/videobook
+	url = https://github.com/Immortal-Fates/videobook.git
