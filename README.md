@@ -29,7 +29,7 @@ git submodule update --init -- deps/paper-summary
 git submodule update --init -- deps/videobook
 ```
 
-- 论文：paper-summary 提供排版和图表工具。固定版本若包含完整总结流程，只取兼容格式。缺失时按内置论文规则输出 Markdown。
+- 论文：paper-summary 提供排版和图表工具。两个入口共用一次增量分析；方法论文保留独立 Pipeline 与 Experiment。固定子模块可能落后于本机，旧版只取兼容格式，章节与内容以 [论文规则](skills/knowledge-aware-learning/references/paper.md) 为准。缺失时按内置论文规则输出 Markdown。
 - 视频：可指定本机 videobook 仓库，或将其放在本仓同级。初始化仅取得源码，运行环境另按依赖说明准备。缺失时仅分析提供的材料，不执行 Pages 发布。
 
 ## 隐私
